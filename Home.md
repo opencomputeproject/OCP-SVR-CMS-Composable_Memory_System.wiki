@@ -2,7 +2,7 @@
 
 # Welcome to the OCP Server - Composable Memory System (CMS) WIKI!
 
-The OCP Composable Memory System is a sub-project within the [Server project](https://www.opencompute.org/wiki/Server/).
+The OCP Composable Memory System is a sub-project within the [Server project](https://github.com/opencomputeproject/OCP-SVR-Server/wiki).
 
 CMS was created based on the work of the SDM team from the OCP Future Technologies Initiative. History can be found in the
 [FTI-SDM Wiki](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative/Software_Defined_Memory)
