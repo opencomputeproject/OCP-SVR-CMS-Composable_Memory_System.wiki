@@ -22,6 +22,17 @@ This project meets once a week via a conference call every Friday  at 9AM-PT / 1
 :-  [https://opencompute-org.zoom.us/j/87523137632?pwd=MFk2QXhsNHE0VzIrZWNKYUJWSnVoUT09 Call Link] Meeting ID: 875 2313 7632 Passcode: 701044
 You can also dial in using your phone: +16469313860,,87523137632# US
 
+==Workstreams==
+There are 5 workstreams in the project:
+:- Composable Workloads (Vikrant Soman, Uber)
+:- DC Memory Fabric Orchestration (Anjaneya Chagam, Intel)
+:- AI & HPC Systems & Fabric (Manoj Wadekar, Meta & Samir Rajadnya, Microsoft)
+:- Computational Programming (Pankaj Mehra, Elephance Memory)
+:- Academia Research (Brian Hirano, Micron)
+
+
+
+
 ==Workgroup Documents==
 ===Whitepapers===
 
@@ -108,6 +119,18 @@ You can also dial in using your phone: +16469313860,,87523137632# US
 |}
 
 ===Past CMS Events===
+
+* [https://www.youtube.com/watch?v=b45ZmOtD1tA CMS - May 02, 2024]
+* [https://www.youtube.com/watch?v=o7NJJwZlqtg CMS - May 02, 2024]
+* [https://www.youtube.com/watch?v=xyU65ZimyZY CMS - May 01, 2024]
+* [https://www.youtube.com/watch?v=TGkF18OJJbA CMS - Apr 26, 2024]
+* [https://www.youtube.com/watch?v=UW_u9CC6DXg CMS - Apr 19, 2024]
+* [https://www.youtube.com/watch?v=bYMAKuQOPCc CMS - Apr 12, 2024]
+* [https://www.youtube.com/watch?v=KlVZPW9iG3g CMS - Apr 05, 2024]
+* [https://www.youtube.com/watch?v=vh9EhqXQMNA CMS - Mar 29, 2024]
+* [https://www.youtube.com/watch?v=6EQJ0YH8XTw CMS - Mar 22, 2024]
+* [https://www.youtube.com/watch?v=xmlbUNiEOiQ CMS - Mar 15, 2024]
+* [https://www.youtube.com/watch?v=tH-RAi5t11w CMS - Mar 08, 2024]
 * [https://www.youtube.com/watch?v=Yzpx3k6fVxU CMS - 23 Feb 2024]
 * [https://www.youtube.com/watch?v=WspAfdtP7ZQ CMS - 16 Feb 2024]
 * [https://www.youtube.com/watch?v=dHcmuqpeqG4 CMS - 9 Feb 2024]
