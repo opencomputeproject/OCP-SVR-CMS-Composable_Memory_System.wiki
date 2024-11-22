@@ -15,23 +15,23 @@ CMS was created based on the work of the SDM team from the OCP Future Technologi
 * [https://drive.google.com/file/d/1lqmUofhrM3fygqkREZh2BHVMLcyNZuSM/view?usp=share_link CMS Scope]
 
 ==Regular Project Calls==
-
 This project meets once a week via a conference call every Friday  at 9AM-PT / 11AM-CT / 12pm-ET / midnight-China(winter) / 12pm-China(summer) please check the call calendar for any updates.
 :- Agendas will be sent out to the [OCP-CMS@ocp-all.groups.io] before each meeting
 :- Check the [https://ocp-all.groups.io/g/OCP-CMS CMS groups.io] page for joining mail list, calendar updates etc.
 :-  [https://opencompute-org.zoom.us/j/87523137632?pwd=MFk2QXhsNHE0VzIrZWNKYUJWSnVoUT09 Call Link] Meeting ID: 875 2313 7632 Passcode: 701044
 You can also dial in using your phone: +16469313860,,87523137632# US
 
+==Sub-Projects==
+:- [https://www.opencompute.org/w/index.php?title=Server/CMS/ComposabilityFabricManager Composability Fabric Manager (CFM)]
+:- [https://www.opencompute.org/w/index.php?title=Server/CMS/ComposableMemoryAppliance Composable Memory Appliance (CMA)]
+
 ==Workstreams==
 There are 5 workstreams in the project:
 :- Composable Workloads (Vikrant Soman, Uber)
 :- DC Memory Fabric Orchestration (Anjaneya Chagam, Intel)
 :- AI & HPC Systems & Fabric (Manoj Wadekar, Meta & Samir Rajadnya, Microsoft)
-:- Computational Programming (Pankaj Mehra, Elephance Memory)
-:- Academia Research (Brian Hirano, Micron)
-
-
-
+:- [https://www.opencompute.org/w/index.php?title=Server/CMS/ComputationalxProgramming Computational Programming] (Pankaj Mehra, Elephance Memory)
+:- [https://www.opencompute.org/w/index.php?title=Server/CMS/Academia-Research Academia Research] (Brian Hirano, Micron)
 
 ==Workgroup Documents==
 ===Whitepapers===
@@ -43,6 +43,11 @@ There are 5 workstreams in the project:
 
 ===Specification Contributions===
 *  Meta/Google Contrib- Draft under review - [https://drive.google.com/file/d/1fFfU7dFmCyl6V9-9qiakdWaDr9d38ewZ/view?usp=drive_link Hyperscale CXL Tiered Memory Expander for OCP - Base Specification]
+* Seagate Contribution - [https://drive.google.com/file/d/1-Uz6qTMqPKYDLq5XxuvOqmL1G-XTSwyR/view?usp=drive_link Composable Memory Appliance (CMA) Base Specification Rev 1.1]
+* Seagate contribution - [https://drive.google.com/file/d/1GzFDwY_19xxYWtxXbk5sHZepdF9SIWrY/view Composable Memory Fabric Management Software and APIs Architecture Rev 1.0]
+
+===Github Contributions===
+* Seagate - [https://github.com/opencomputeproject/OCP-SVR-CMS-CFM-Composability_Fabric_Manager - CMA-CFM-Composability_Fabric_Manager Github]
 
 ==Recordings from Past Calls==
 
@@ -119,6 +124,20 @@ There are 5 workstreams in the project:
 |}
 
 ===Past CMS Events===
+* [https://www.youtube.com/watch?v=LGdz8b6L0AQ CMS - Nov 21, 2024]
+* [https://www.youtube.com/watch?v=qd2-7dg5hMI CMS - Nov 15, 2024]
+* [https://www.youtube.com/watch?v=ZZ3URA_1wIs CMS - Nov 14, 2024]
+* [https://www.youtube.com/watch?v=vbKK2GrI0mg CMS - Nov 08, 2024]
+* [https://www.youtube.com/watch?v=Yj0nXnZlDUM CMS - Nov 01, 2024]
+* [https://www.youtube.com/watch?v=kXymxHe2LKU CMS - Oct 25, 2024]
+* [https://www.youtube.com/watch?v=2GcpKs_NmOE CMS - Oct 11, 2024]
+* [https://www.youtube.com/watch?v=yJBuZtlwCsg CMS - Oct 04, 2024]
+* [https://www.youtube.com/watch?v=AplPuyeza9U CMS - Sep 20, 2024]
+* [https://www.youtube.com/watch?v=uFuoCTyyC_c CMS - Sep 13, 2024: Seagate Presenting CMA Specification - Mohamad El-Batal]
+* [https://www.youtube.com/watch?v=6IuDOQmHYus CMS - Sep 06, 2024]
+* [https://www.youtube.com/watch?v=ejRtM_Vzuz4 CMS - Aug 30, 2024: CXL Type 2 card perf analysis - Part II] [https://drive.google.com/file/d/1vUSXD6t6vFoRxZL9Ncg2CQ9Ksp5dHsaC/view?usp=drive_link : Presentation deck]
+* [https://www.youtube.com/watch?v=8wR9eoW1-qI CMS - Aug 23, 2024: CXL Type 2 card perf analysis - Part I] [https://drive.google.com/file/d/1vUSXD6t6vFoRxZL9Ncg2CQ9Ksp5dHsaC/view?usp=drive_link : Presentation deck]
+* [https://www.youtube.com/watch?v=_uwXa8mYpN4 CMS - Aug 16, 2024]
 * [https://www.youtube.com/watch?v=QRWHpwKCdRE CMS - Aug 02, 2024]
 * [https://www.youtube.com/watch?v=bZ7sZgJQqVM CMS - Jul 26, 2024 - 01:30PM]
 * [https://www.youtube.com/watch?v=kDpKKrGPovA CMS - Jul 26, 2024 - 12:00PM]
