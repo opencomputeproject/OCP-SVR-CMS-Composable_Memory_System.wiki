@@ -125,7 +125,6 @@ There are 5 workstreams in the project:
 
 ===Past CMS Events===
 * [https://www.youtube.com/watch?v=LGdz8b6L0AQ CMS - Nov 21, 2024]
-* [https://www.youtube.com/watch?v=qd2-7dg5hMI CMS - Nov 15, 2024]
 * [https://www.youtube.com/watch?v=ZZ3URA_1wIs CMS - Nov 14, 2024]
 * [https://www.youtube.com/watch?v=vbKK2GrI0mg CMS - Nov 08, 2024]
 * [https://www.youtube.com/watch?v=Yj0nXnZlDUM CMS - Nov 01, 2024]
