@@ -51,86 +51,18 @@ There are 5 workstreams in the project:
 
 ==Recordings from Past Calls==
 
-===Active documents===
-{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
-|-
-! Type
-! Description
-! Version
-! Submit Date
-! Contributor
-! License
-! Notes
-|-
-| Proposal
-| Converged Memory Systems (CMS) sub-project proposal <br>
-[http://files.opencompute.org/oc/public.php?service=files&t=1bb2db06d5eef4d16004d90131afcfea SDM Update Global OCP 2022] <br>
-[http://files.opencompute.org/oc/public.php?service=files&t=e78e120e987c354308e383afcb9213e9 2022-10-7 SDM Scope - Final]
-| n/a
-| 10/27/2022
-| Manoj Wadekar (Meta)
-| n/a
-| Discussed in 11/30 Server Project call
-|-
-| Proposal
-| [https://drive.google.com/file/d/1pW2Ok78s8S36gmLoO_SceKurTmU5FPVb/view?usp=share_link SFF-TA-1034 CMM Proposal] <br>
-[https://drive.google.com/file/d/1pW2Ok78s8S36gmLoO_SceKurTmU5FPVb/view?usp=share_link Video recording 12/14/2022 ]
-| n/a
-| 12/07/2022 and 12/14/2022
-| Anant Thakar (Cisco)
-| n/a
-| Discussed in 12/07 and 12/14 CMS Project calls
-|-
-| Proposal
-| Memory Pooling Challenges <br>
-[https://drive.google.com/file/d/1uIxYrVpvs3OMqnD2L0vffxH_HtbOjpwc/view?usp=share_link Memory Pooling Challenges] <br>
-| n/a
-| 01/04/2023
-| Mahesh Wagh (AMD)
-| n/a
-| Discussed in 01/04 CMS Weekly call
-|-
-| Proposal
-| [https://docs.google.com/presentation/d/10jKlYAj4qwCHm2zwDsuXDHtV1kQGVUAL/edit?usp=share_link&ouid=107382716916616337397&rtpof=true&sd=true A framework to create specification related to memory pooling and memory expansion ]
-| n/a
-| 01/11/2023
-| Samir Rajadnya (Microsoft)
-| n/a
-| Discussed in 01/11 and 01/25 CMS Weekly call
-|-
-| Proposal
-| [https://drive.google.com/file/d/1n-qkukUt_-cCGzlcQorbgLWBL_nKao-b/view?usp=share_link Memory Access Tracking - baseline proposal ]
-| n/a
-| 02/01/2023
-| Anjaneya (Reddy) Chagam (Intel)
-| n/a
-| To be Discussed in 02/01 CMS Weekly call
-|-
-| Proposal
-| [https://drive.google.com/file/d/1RisCU60I6yYHxbWTbxrUiKl-ZB8r2H5y/view?usp=share_link Chameleon and Hotness tracking in TPP ]
-| n/a
-| 02/15/2023
-| Abhishek Dhanotia, Johannes Weiner (Meta)
-| n/a
-|  Discussed in 02/15 CMS Weekly call
-|-
-| Proposal
-| [https://drive.google.com/file/d/1awHXnByiMnDUkJNpMjMwkyETB5ukkcIQ/view?usp=share_link CMS:Scope Discussion]
-| n/a
-| 02/22/2023
-| Manoj Wadekar(Meta)
-| n/a
-|  Discussed in 02/22 CMS Weekly call
-|}
 
 ===Past CMS Events===
 ====2025====
+* [https://www.youtube.com/watch?v=-rW1JBk4fso Feb 28, 2025]
+* [https://www.youtube.com/watch?v=uj0FiIx7sVU Feb 21, 2025]
+* [https://www.youtube.com/watch?v=gfMt3_ybYUQ Feb 14, 2025]
+* [https://www.youtube.com/watch?v=sS2ZxR__KXk Feb 07, 2025]
 * [https://www.youtube.com/watch?v=1m3OKjBLG_E Jan 31, 2025]
 * [https://www.youtube.com/watch?v=a7VuaF4iEvI Jan 24, 2025]
-* [https://www.youtube.com/watch?v=bAOUWI-ZLR0 Jan 23, 2025]
 * [https://www.youtube.com/watch?v=zAD7-NAH5Go Jan 17, 2025]
-* [https://www.youtube.com/watch?v=3eJ03rC9MgU Jan 16, 2025]
 * [https://www.youtube.com/watch?v=-VgMj84bWbs Jan 10, 2025]
+
 ====2024====
 * [https://www.youtube.com/watch?v=-eOFoMTESeg Dec 20, 2024]
 * [https://www.youtube.com/watch?v=LLQHxelGzF4 Dec 13, 2024]
@@ -214,3 +146,75 @@ There are 5 workstreams in the project:
 ====2022====
 * [https://www.youtube.com/watch?v=-ShY681Payc Dec 14, 2022]
 * [https://www.youtube.com/watch?v=dvAsazUjvfM Dec 07, 2022]
+
+===Archived documents===
+{| class="wikitable" style="width: 100%; margin:auto; vertical-align:top; text-align:left;"
+|-
+! Type
+! Description
+! Version
+! Submit Date
+! Contributor
+! License
+! Notes
+|-
+| Proposal
+| Converged Memory Systems (CMS) sub-project proposal <br>
+[http://files.opencompute.org/oc/public.php?service=files&t=1bb2db06d5eef4d16004d90131afcfea SDM Update Global OCP 2022] <br>
+[http://files.opencompute.org/oc/public.php?service=files&t=e78e120e987c354308e383afcb9213e9 2022-10-7 SDM Scope - Final]
+| n/a
+| 10/27/2022
+| Manoj Wadekar (Meta)
+| n/a
+| Discussed in 11/30 Server Project call
+|-
+| Proposal
+| [https://drive.google.com/file/d/1pW2Ok78s8S36gmLoO_SceKurTmU5FPVb/view?usp=share_link SFF-TA-1034 CMM Proposal] <br>
+[https://drive.google.com/file/d/1pW2Ok78s8S36gmLoO_SceKurTmU5FPVb/view?usp=share_link Video recording 12/14/2022 ]
+| n/a
+| 12/07/2022 and 12/14/2022
+| Anant Thakar (Cisco)
+| n/a
+| Discussed in 12/07 and 12/14 CMS Project calls
+|-
+| Proposal
+| Memory Pooling Challenges <br>
+[https://drive.google.com/file/d/1uIxYrVpvs3OMqnD2L0vffxH_HtbOjpwc/view?usp=share_link Memory Pooling Challenges] <br>
+| n/a
+| 01/04/2023
+| Mahesh Wagh (AMD)
+| n/a
+| Discussed in 01/04 CMS Weekly call
+|-
+| Proposal
+| [https://docs.google.com/presentation/d/10jKlYAj4qwCHm2zwDsuXDHtV1kQGVUAL/edit?usp=share_link&ouid=107382716916616337397&rtpof=true&sd=true A framework to create specification related to memory pooling and memory expansion ]
+| n/a
+| 01/11/2023
+| Samir Rajadnya (Microsoft)
+| n/a
+| Discussed in 01/11 and 01/25 CMS Weekly call
+|-
+| Proposal
+| [https://drive.google.com/file/d/1n-qkukUt_-cCGzlcQorbgLWBL_nKao-b/view?usp=share_link Memory Access Tracking - baseline proposal ]
+| n/a
+| 02/01/2023
+| Anjaneya (Reddy) Chagam (Intel)
+| n/a
+| To be Discussed in 02/01 CMS Weekly call
+|-
+| Proposal
+| [https://drive.google.com/file/d/1RisCU60I6yYHxbWTbxrUiKl-ZB8r2H5y/view?usp=share_link Chameleon and Hotness tracking in TPP ]
+| n/a
+| 02/15/2023
+| Abhishek Dhanotia, Johannes Weiner (Meta)
+| n/a
+|  Discussed in 02/15 CMS Weekly call
+|-
+| Proposal
+| [https://drive.google.com/file/d/1awHXnByiMnDUkJNpMjMwkyETB5ukkcIQ/view?usp=share_link CMS:Scope Discussion]
+| n/a
+| 02/22/2023
+| Manoj Wadekar(Meta)
+| n/a
+|  Discussed in 02/22 CMS Weekly call
+|}
